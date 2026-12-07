@@ -2,48 +2,67 @@
 
 🎓 Informatikstudent an der Friedrich-Schiller-Universität Jena
 
+🔐 Schwerpunkt: Cybersecurity und Softwareentwicklung
+
+💼 Offen für Werkstudentenstellen in der IT
+
 ---
 
-# 👨‍💻 Über mich
+## 👨‍💻 Über mich
 
-Ich interessiere mich besonders für:
+Ich lerne am liebsten, indem ich selbst baue, teste und verstehe, wie Systeme funktionieren und wo ihre Schwachstellen liegen.
+
+Mich interessieren besonders:
 
 - 💻 Softwareentwicklung
 - 🔐 Cybersecurity
 - 🤖 Künstliche Intelligenz
 
-Mein Ziel ist es, mein Wissen durch praktische Projekte zu erweitern und moderne Softwarelösungen zu entwickeln.
+---
+
+## 🚀 Projekte
+
+### 🔐 [Passwort-Manager](https://github.com/Mox1st/password-manager)
+
+Lokaler Desktop-Passwortmanager für macOS mit Java, JavaFX und SQLite.
+
+- AES-256-GCM-Verschlüsselung und PBKDF2-HMAC-SHA256
+- Verschlüsselte Backups und Wiederherstellung
+- 57 automatisierte Tests
+
+### 🎮 Mühle-Spiel (Uni-Softwareprojekt)
+
+Grafisches Mühle-Spiel für zwei Spieler mit Java und JavaFX, entwickelt im Zweierteam an der FSU Jena.
+
+- Alle Spielphasen und Sonderregeln umgesetzt
+- Tests mit JUnit 5
+- Repository privat (Uni-Projekt)
 
 ---
 
-# 🛠️ Technologien
+## 🛠️ Technologien
 
-- Java
-- Python
-- SQL
-- Git
-- Linux
+Java · JavaFX · Python · SQL · SQLite · Git · Linux · Maven · JUnit
 
 ---
 
-# 🚀 Aktuelle Projekte
+## 📜 Zertifikate
 
-- 🔐 Password Manager (Java)
-- 📚 Studentenverwaltungssystem
-- 💰 Expense Tracker
+- Networking Basics – Cisco Networking Academy (2026)
+- Git Fundamentals – GitMastery (2026)
 
 ---
 
-# 📖 Aktuell lerne ich
+## 📖 Aktuell lerne ich
 
+- Linux und IT-Sicherheit mit Hack The Box
 - Spring Boot
 - Datenstrukturen & Algorithmen
 - Objektorientierte Programmierung
-- Cybersecurity
 
 ---
 
-# 🎯 Ziele
+## 🎯 Ziele
 
 - Eigene Softwareprojekte entwickeln
 - Mein GitHub kontinuierlich erweitern
@@ -52,7 +71,7 @@ Mein Ziel ist es, mein Wissen durch praktische Projekte zu erweitern und moderne
 
 ---
 
-# 📫 Kontakt
+## 📫 Kontakt
 
-🔗 LinkedIn:
-https://www.linkedin.com/in/mohammad-abdo-2015-it/
+- 🔗 LinkedIn: [Mohammad Abdo](https://www.linkedin.com/in/mohammad-abdo-2015-it/)
+- 📱 Instagram & TikTok: @mox1st (IT & Studium)
